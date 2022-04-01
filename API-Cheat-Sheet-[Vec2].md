@@ -355,7 +355,7 @@ Computes and returns the normalized 2D vector.
 
 **Return**
 
-Returns the self `Vec2` instance.
+Returns the new `Vec2` instance.
 
 **Example**
 ```javascript
@@ -398,7 +398,7 @@ Computes and returns the 2D vector cross between the self vector and an another 
 
 **Return**
 
-Returns the self `Vec2` instance.
+Returns the new `Vec2` instance.
 
 **Example**
 ```javascript
@@ -421,7 +421,7 @@ Computes and returns the slurp interpolation between the self vector and an anot
 
 **Return**
 
-Returns the self `Vec2` instance.
+Returns the new `Vec2` instance.
 
 **Example**
 ```javascript
