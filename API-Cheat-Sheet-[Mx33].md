@@ -406,6 +406,7 @@ Rotates 3x3 matrix from a given angle.
 This is equivalent to (but much faster than): `Camel.Mx33.prototype.Identity` and `Camel.Mx33.prototype.Rotate`.
 
 **Parameter**
+* `angle:number` - The angle is rotated. Required
 
 **Return**
 
@@ -430,6 +431,9 @@ console.log(mx.LoadMxFloat());
 Scaling the 3x3 matrix from a given 2D vector.
 
 This is equivalent to (but much faster than): `Camel.Mx33.prototype.Identity` and `Camel.Mx33.prototype.Scale`.
+
+**Parameter**
+* `vector:object` - The 2D vector object has scaled. Required
 
 **Return**
 
