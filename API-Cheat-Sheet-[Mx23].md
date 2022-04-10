@@ -40,6 +40,7 @@ let mx = new Camel.Mx23(1.0, 2.0, 3.0, 1.0, 2.5, 1.0);
 console.log(mx.mat);
 ```
 ***
+### Methods
 #### `LoadMXFloat`
 Retrieves the `Float32Array(6)` data.
 
