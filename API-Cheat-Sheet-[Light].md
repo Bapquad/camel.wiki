@@ -1,6 +1,6 @@
 > *Manipulating the basic light.*
 
-**Note:** This class is extended by [`Color`](https://github.com/Bapquad/camel/wiki/API-Cheat-Sheet-%5BColor%5D).
+**Note:** This class extends from [`Color`](https://github.com/Bapquad/camel/wiki/API-Cheat-Sheet-%5BColor%5D).
 
 **Parameters**
 * `x:number` - The position x-coordinate of the light. Required
