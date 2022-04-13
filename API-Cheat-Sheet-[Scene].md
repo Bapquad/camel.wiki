@@ -19,14 +19,14 @@ let scene = new Camel.Scene((s) => {
 });
 ```
 ***
+### Properties
 #### `visible`
 Holds the flag which specifies whether the scene is visible or not.
 
-Default, it had set to `true` value.
 
 **Value**
 
-The boolean value.
+The boolean value. Default, it had set to `true` value.
 
 **Example**
 ```javascript
@@ -41,11 +41,9 @@ console.log(scene.visible);
 #### `disable`
 Holds the flag which specifies whether the scene is disable or is enable.
 
-Default, it had set to `false` value.
-
 **Value**
 
-The boolean value.
+The boolean value. Default, it had set to `false` value.
 
 **Example**
 ```javascript
@@ -55,6 +53,64 @@ let scene = new Camel.Scene();
 
 // Print the scene
 console.log(scene.disable);
+```
+***
+#### `particleHolder`
+The array holds the particle items.
+
+**Value**
+
+The number. Default, it has the length to `32` value.
+
+**Example**
+```javascript
+import {Camel} from '@bapquad/camel'
+
+let scene = new Camel.Scene();
+
+// Print the scene
+console.log(scene.particleHolder);
+```
+***
+### Methods
+#### `Enable`
+Enables the scene.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the void value.
+
+**Example**
+```javascript
+import {Camel} from '@bapquad/camel'
+
+let scene = new Camel.Scene();
+
+// Enable the scene
+scene.Enable();
+```
+***
+#### `Disable`
+Disables the scene.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the void value.
+
+**Example**
+```javascript
+import {Camel} from '@bapquad/camel'
+
+let scene = new Camel.Scene();
+
+// Disable the scene
+scene.Disable();
 ```
 ***
 #### `AddRenderer`
